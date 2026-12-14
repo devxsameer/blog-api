@@ -1,6 +1,7 @@
 {
   "version": 2,
-  "buildCommand": "pnpm build",
+  "framework": null,
+  "buildCommand": "pnpm build && mkdir -p public && printf 'User-agent: *\\nDisallow: /\\n' > public/robots.txt",
   "installCommand": "pnpm install",
   "rewrites": [{ "source": "/(.*)", "destination": "/api" }]
 }
