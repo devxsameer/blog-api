@@ -1,12 +1,5 @@
 {
   "version": 2,
   "buildCommand": "pnpm build",
-  "installCommand": "pnpm install",
-  "outputDirectory": "dist",
-  "rewrites": [
-    {
-      "source": "/(.*)",
-      "destination": "server.js"
-    }
-  ]
+  "installCommand": "pnpm install"
 }
