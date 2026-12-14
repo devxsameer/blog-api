@@ -6,9 +6,9 @@ This project demonstrates **real-world backend engineering practices** including
 
 > ⚡ This backend is intentionally over-engineered for a portfolio project to demonstrate real-world backend engineering decisions.
 
-**🌐 Live API:** [https://blogapi.devxsameer.me](https://blogapi.devxsameer.me)  
-**📚 API Docs:** [https://blogapi.devxsameer.me/docs](https://blogapi.devxsameer.me/docs) _(development mode only)_  
-**💻 Portfolio:** [devxsameer.me](https://devxsameer.me)
+**🌐 Live API:** [https://blogapi.devxsameer.in](https://blogapi.devxsameer.in)  
+**📚 API Docs:** [https://blogapi.devxsameer.in/docs](https://blogapi.devxsameer.in/docs) _(development mode only)_  
+**💻 Portfolio:** [devxsameer.in](https://devxsameer.in)
 
 **Deployment:** Serverless function on **Vercel** with **Neon PostgreSQL** — demonstrating modern serverless architecture patterns.
 
@@ -347,7 +347,7 @@ DB_DRIVER=neon  # or 'pg' for local PostgreSQL
 ## 📖 API Documentation
 
 - **Development:** [http://localhost:6969/docs](http://localhost:6969/docs)
-- **Production:** [https://blogapi.devxsameer.me/docs](https://blogapi.devxsameer.me/docs) _(development mode only)_
+- **Production:** [https://blogapi.devxsameer.in/docs](https://blogapi.devxsameer.in/docs) _(development mode only)_
 
 ### Key Endpoints
 
@@ -509,7 +509,7 @@ test("revokes all tokens on logout", async () => {
 
 ### Serverless (Production)
 
-This API runs as a **Vercel serverless function** at [blogapi.devxsameer.me](https://blogapi.devxsameer.me):
+This API runs as a **Vercel serverless function** at [blogapi.devxsameer.in](https://blogapi.devxsameer.in):
 
 - **Platform:** Vercel Edge Network
 - **Database:** Neon PostgreSQL (serverless Postgres)
@@ -623,7 +623,7 @@ DB_DRIVER=neon  # or 'pg' for local PostgreSQL
 ## 📖 API Documentation
 
 - **Development:** [http://localhost:6969/docs](http://localhost:6969/docs)
-- **Production:** [https://blogapi.devxsameer.me/docs](https://blogapi.devxsameer.me/docs) _(development mode only)_
+- **Production:** [https://blogapi.devxsameer.in/docs](https://blogapi.devxsameer.in/docs) _(development mode only)_
 
 ### Key Endpoints
 
@@ -768,7 +768,7 @@ This API is not my only project — it's the one I chose to **over-engineer inte
 
 ### 📫 Let's Connect
 
-- **Portfolio:** [devxsameer.me](https://devxsameer.me)
+- **Portfolio:** [devxsameer.in](https://devxsameer.in)
 - **GitHub:** [github.com/devxsameer](https://github.com/devxsameer)
 - **LinkedIn:** [linkedin.com/in/devxsameer](https://linkedin.com/in/devxsameer)
 - **Email:** [devxsameer@gmail.com](mailto:devxsameer@gmail.com)
